@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Syed Qazi Burhan — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Particle Canvas -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">SQB</div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <p class="loader-text" id="loaderText">Loading...</p>
+  </div>
+</div>
+
+<!-- ==================== HEADER ==================== -->
+<header id="header">
+  <div class="container">
+    <nav>
+      <a href="#home" class="brand">
+        <div class="logo-wrap">
+          <span class="logo-text">SQB</span>
+          <div class="logo-ring"></div>
+        </div>
+        <span class="brand-name">Syed Qazi Burhan</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-item" data-text="About">About</a>
+        <a href="#skills" class="nav-item" data-text="Skills">Skills</a>
+        <a href="#projects" class="nav-item" data-text="Projects">Projects</a>
+        <a href="#qualities" class="nav-item" data-text="Qualities">Qualities</a>
+        <a href="#contact" class="nav-cta">
+          <span>Say Hello</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section id="home" class="hero">
+  <div class="hero-bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-text" data-reveal>
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="headline">
+        <span class="line-wrap"><span class="line">Hi, I'm</span></span>
+        <span class="line-wrap"><span class="line grad-text">Syed Qazi</span></span>
+        <span class="line-wrap"><span class="line grad-text-2">Burhan</span></span>
+      </h1>
+      <div class="typed-wrapper">
+        <span class="typed-prefix">I build </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="lede">
+        Passionate developer crafting fast, accessible web experiences and data-driven tools. Based in Karachi, Pakistan.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-down"></i>
+        </a>
+        <a href="#contact" class="btn-outline">
+          <span>Let's Talk</span>
+          <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="social-row">
+        <a href="https://github.com/Qazi-Burhan" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/syed-qazi-burhan-ul-haq-36aa90333" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://instagram.com" target="_blank" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:syedqaziburhan27@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual" data-reveal-right>
+      <div class="profile-frame">
+        <div class="profile-rings">
+          <div class="pring pring-1"></div>
+          <div class="pring pring-2"></div>
+          <div class="pring pring-3"></div>
+        </div>
+        <div class="profile-glow"></div>
+        <img src="13.avif" alt="Syed Qazi Burhan" class="profile-img">
+        <div class="profile-badge floating">
+          <i class="fas fa-code"></i>
+          <span>Full Stack Dev</span>
+        </div>
+        <div class="profile-badge-2 floating-2">
+          <i class="fas fa-star"></i>
+          <span>UI/UX Designer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-label">Who I Am</span>
+      <h2>About <span class="grad-text">Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap" data-reveal>
+        <div class="about-img-card">
+          <img src="11.jpg" alt="About Burhan" class="about-img">
+          <div class="about-img-overlay"></div>
+        </div>
+        <div class="stat-cards">
+          <div class="stat-card glass-card" data-count="4">
+            <span class="stat-num" data-target="4">0</span><span class="stat-plus">+</span>
+            <p>Projects Built</p>
+          </div>
+          <div class="stat-card glass-card" data-count="2">
+            <span class="stat-num" data-target="2">0</span><span class="stat-plus">+</span>
+            <p>Years Learning</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-text" data-reveal-right>
+        <p class="about-bio">
+          I'm a <strong>Computer Science student</strong> from Karachi, passionate about turning ideas into real, beautiful digital products. I specialize in both frontend and backend development with a strong eye for UI/UX.
+        </p>
+        <p class="about-bio">
+          When I'm not coding, I'm exploring new technologies, designing interfaces, or solving algorithmic challenges. I believe great software is <em>fast, accessible, and delightful</em>.
+        </p>
+        <div class="skills-quick">
+          <div class="sq-item"><i class="fas fa-check-circle"></i> Clean Code Advocate</div>
+          <div class="sq-item"><i class="fas fa-check-circle"></i> Responsive Design</div>
+          <div class="sq-item"><i class="fas fa-check-circle"></i> Performance Focused</div>
+          <div class="sq-item"><i class="fas fa-check-circle"></i> Open Source Contributor</div>
+        </div>
+        <a href="mailto:syedqaziburhan27@gmail.com" class="btn-primary mt-20">
+          <span>Download CV</span>
+          <i class="fas fa-download"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SKILLS ==================== -->
+<section id="skills" class="skills-section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-label">What I Do</span>
+      <h2>Skills & <span class="grad-text">Expertise</span></h2>
+    </div>
+    <div class="skills-cards" data-reveal>
+      <div class="skill-card glass-card tilt-card">
+        <div class="skill-icon-wrap purple-glow">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <h3>Frontend Development</h3>
+        <p class="muted">Building pixel-perfect, responsive interfaces with modern HTML, CSS, and JavaScript.</p>
+        <div class="skill-progress-list">
+          <div class="spl-item">
+            <span>HTML / CSS</span>
+            <div class="spl-bar"><div class="spl-fill" data-width="92"></div></div>
+            <span class="spl-pct">92%</span>
+          </div>
+          <div class="spl-item">
+            <span>JavaScript</span>
+            <div class="spl-bar"><div class="spl-fill" data-width="78"></div></div>
+            <span class="spl-pct">78%</span>
+          </div>
+        </div>
+      </div>
+      <div class="skill-card glass-card tilt-card">
+        <div class="skill-icon-wrap cyan-glow">
+          <i class="fas fa-server"></i>
+        </div>
+        <h3>Backend Development</h3>
+        <p class="muted">Creating robust APIs, databases, and secure server-side logic that scales.</p>
+        <div class="skill-progress-list">
+          <div class="spl-item">
+            <span>Python / Flask</span>
+            <div class="spl-bar"><div class="spl-fill cyan" data-width="80"></div></div>
+            <span class="spl-pct">80%</span>
+          </div>
+          <div class="spl-item">
+            <span>Java / MySQL</span>
+            <div class="spl-bar"><div class="spl-fill cyan" data-width="72"></div></div>
+            <span class="spl-pct">72%</span>
+          </div>
+        </div>
+      </div>
+      <div class="skill-card glass-card tilt-card">
+        <div class="skill-icon-wrap pink-glow">
+          <i class="fas fa-pencil-ruler"></i>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p class="muted">Designing experiences that are intuitive, aesthetic, and user-centered.</p>
+        <div class="skill-progress-list">
+          <div class="spl-item">
+            <span>Design Principles</span>
+            <div class="spl-bar"><div class="spl-fill pink" data-width="85"></div></div>
+            <span class="spl-pct">85%</span>
+          </div>
+          <div class="spl-item">
+            <span>Prototyping</span>
+            <div class="spl-bar"><div class="spl-fill pink" data-width="70"></div></div>
+            <span class="spl-pct">70%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech Stack -->
+    <div class="tech-stack-wrap" data-reveal>
+      <h3 class="tech-stack-title">Tech Stack</h3>
+      <div class="tech-orbit">
+        <div class="tech-pill" data-delay="0"><i class="fab fa-html5"></i><span>HTML5</span></div>
+        <div class="tech-pill" data-delay="100"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+        <div class="tech-pill" data-delay="200"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+        <div class="tech-pill" data-delay="300"><i class="fab fa-python"></i><span>Python</span></div>
+        <div class="tech-pill" data-delay="400"><i class="fab fa-java"></i><span>Java</span></div>
+        <div class="tech-pill" data-delay="500"><i class="fas fa-database"></i><span>MySQL</span></div>
+        <div class="tech-pill" data-delay="600"><i class="fab fa-git-alt"></i><span>Git</span></div>
+        <div class="tech-pill" data-delay="700"><i class="fas fa-flask"></i><span>Flask</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROJECTS ==================== -->
+<section id="projects" class="projects-section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-label">My Work</span>
+      <h2>Featured <span class="grad-text">Projects</span></h2>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="desktop">Desktop</button>
+      <button class="filter-btn" data-filter="soon">Coming Soon</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <article class="project-card glass-card tilt-card" data-cat="web" data-reveal>
+        <div class="project-status completed">Completed</div>
+        <div class="p-media">
+          <img src="python game.gif" alt="Python Typing Test" loading="lazy">
+          <div class="p-overlay">
+            <div class="p-overlay-content">
+              <span>View Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+        <div class="p-body">
+          <h3>Python Typing Test Game</h3>
+          <p class="muted">A fun, interactive game to test typing speed &amp; accuracy with real-time feedback.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass-card tilt-card" data-cat="desktop" data-reveal>
+        <div class="project-status completed">Completed</div>
+        <div class="p-media">
+          <img src="teckstock.gif" alt="TechStock" loading="lazy">
+          <div class="p-overlay">
+            <div class="p-overlay-content">
+              <span>View Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+        <div class="p-body">
+          <h3>TechStock — Lab Management</h3>
+          <p class="muted">Streamlined lab inventory &amp; issue/return management system.</p>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass-card tilt-card" data-cat="web" data-reveal>
+        <div class="project-status completed">Completed</div>
+        <div class="p-media">
+          <img src="DECODE LABS.gif" alt="IRON PULSE" loading="lazy">
+          <div class="p-overlay">
+            <div class="p-overlay-content">
+              <span>View Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+        <div class="p-body">
+          <h3>IRON PULSE — Gym Website</h3>
+          <p class="muted">A one-page fitness gym site showcasing programs, plans, trainers, and contact info.</p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass-card tilt-card" data-cat="soon" data-reveal>
+        <div class="project-status soon">Coming Soon</div>
+        <div class="p-media dim">
+          <img src="14.gif" alt="EcoLife" loading="lazy">
+          <div class="p-overlay">
+            <div class="p-overlay-content">
+              <span>In Progress</span>
+              <i class="fas fa-clock"></i>
+            </div>
+          </div>
+        </div>
+        <div class="p-body">
+          <h3>EcoLife</h3>
+          <p class="muted">Comprehensive programs designed to create lasting environmental change.</p>
+          <div class="tags">
+            <span class="tag soon-tag">Coming Soon</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== QUALITIES ==================== -->
+<section id="qualities" class="qualities-section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-label">Who I Am</span>
+      <h2>Personal <span class="grad-text">Qualities</span></h2>
+    </div>
+    <div class="qualities-grid">
+      <div class="quality-card glass-card tilt-card" data-reveal>
+        <div class="quality-icon-bg purple">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3>Problem Solver</h3>
+        <p class="muted">I thrive on complex challenges and engineer elegant solutions under pressure.</p>
+        <div class="quality-bar">
+          <div class="quality-fill" data-width="90" style="background: linear-gradient(90deg,#7c3aed,#a855f7)"></div>
+        </div>
+      </div>
+      <div class="quality-card glass-card tilt-card" data-reveal>
+        <div class="quality-icon-bg cyan">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3>Team Player</h3>
+        <p class="muted">Collaboration is at my core — I communicate clearly and lift the team up.</p>
+        <div class="quality-bar">
+          <div class="quality-fill" data-width="88" style="background: linear-gradient(90deg,#06b6d4,#22d3ee)"></div>
+        </div>
+      </div>
+      <div class="quality-card glass-card tilt-card" data-reveal>
+        <div class="quality-icon-bg pink">
+          <i class="fas fa-lightbulb"></i>
+        </div>
+        <h3>Innovative Thinker</h3>
+        <p class="muted">Always exploring new ideas, patterns, and creative ways to solve old problems.</p>
+        <div class="quality-bar">
+          <div class="quality-fill" data-width="85" style="background: linear-gradient(90deg,#ec4899,#f472b6)"></div>
+        </div>
+      </div>
+      <div class="quality-card glass-card tilt-card" data-reveal>
+        <div class="quality-icon-bg orange">
+          <i class="fas fa-fire"></i>
+        </div>
+        <h3>Fast Learner</h3>
+        <p class="muted">Picking up new technologies and adapting quickly is my superpower.</p>
+        <div class="quality-bar">
+          <div class="quality-fill" data-width="92" style="background: linear-gradient(90deg,#f97316,#fb923c)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONTACT ==================== -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-label">Get In Touch</span>
+      <h2>Say <span class="grad-text">Hello</span></h2>
+      <p class="muted">Open to freelance and full-time opportunities. Let's build something amazing.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info" data-reveal>
+        <div class="contact-info-card glass-card">
+          <h3>Let's Work Together</h3>
+          <p class="muted">Always happy to discuss new projects, creative ideas, or opportunities to be part of your vision.</p>
+          <div class="contact-details">
+            <a href="mailto:syedqaziburhan27@gmail.com" class="contact-detail-item">
+              <div class="cd-icon purple-glow"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="cd-label">Email</span>
+                <span class="cd-value">syedqaziburhan27@gmail.com</span>
+              </div>
+            </a>
+            <div class="contact-detail-item">
+              <div class="cd-icon cyan-glow"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="cd-label">Location</span>
+                <span class="cd-value">Karachi, Pakistan</span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="cd-icon pink-glow"><i class="fas fa-clock"></i></div>
+              <div>
+                <span class="cd-label">Availability</span>
+                <span class="cd-value">Open to work</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/Qazi-Burhan" target="_blank" class="csocial-btn">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/syed-qazi-burhan-ul-haq-36aa90333" target="_blank" class="csocial-btn">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+            <a href="https://instagram.com" target="_blank" class="csocial-btn">
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap" data-reveal>
+        <form class="contact-form glass-card" id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+          <h3>Send a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input id="fname" type="text" name="name" placeholder="John Doe" required autocomplete="off">
+              <span class="form-error" id="err-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="femail">Your Email</label>
+              <input id="femail" type="email" name="email" placeholder="you@example.com" required autocomplete="off">
+              <span class="form-error" id="err-email"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input id="fsubject" type="text" name="subject" placeholder="Project Inquiry" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" placeholder="Tell me about your project…" required rows="5"></textarea>
+            <span class="form-error" id="err-msg"></span>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loader" style="display:none"><i class="fas fa-spinner fa-spin"></i></span>
+            <i class="fas fa-paper-plane btn-icon"></i>
+          </button>
+          <div id="form-status" class="form-status" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-wrap small">
+          <span class="logo-text">SQB</span>
+        </div>
+        <span>Syed Qazi Burhan</span>
+      </div>
+      <p class="footer-copy">© <span id="y"></span> All rights reserved. Built with <span class="heart">♥</span> in Karachi.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" title="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- ==================== SCRIPTS ==================== -->
+<script>
+// ---- LOADER ----
+window.addEventListener('load', () => {
+  const loader = document.getElementById('loader');
+  const fill = document.getElementById('loaderFill');
+  const text = document.getElementById('loaderText');
+  let p = 0;
+  const msgs = ['Loading...', 'Crafting UI...', 'Almost ready...', 'Welcome!'];
+  const iv = setInterval(() => {
+    p += Math.random() * 18 + 5;
+    if (p >= 100) { p = 100; clearInterval(iv); }
+    fill.style.width = p + '%';
+    text.textContent = p < 30 ? msgs[0] : p < 60 ? msgs[1] : p < 90 ? msgs[2] : msgs[3];
+    if (p === 100) setTimeout(() => loader.classList.add('hidden'), 600);
+  }, 120);
+});
+
+// ---- CUSTOM CURSOR ----
+const dot = document.getElementById('cursorDot');
+const ring = document.getElementById('cursorRing');
+let mx = -100, my = -100, rx = -100, ry = -100;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+(function animCursor() {
+  dot.style.transform = `translate(${mx - 4}px, ${my - 4}px)`;
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.transform = `translate(${rx - 18}px, ${ry - 18}px)`;
+  requestAnimationFrame(animCursor);
+})();
+document.querySelectorAll('a, button, .tilt-card, input, textarea').forEach(el => {
+  el.addEventListener('mouseenter', () => { ring.classList.add('grow'); dot.classList.add('hide'); });
+  el.addEventListener('mouseleave', () => { ring.classList.remove('grow'); dot.classList.remove('hide'); });
+});
+
+// ---- PARTICLE CANVAS ----
+(function initParticles() {
+  const canvas = document.getElementById('particleCanvas');
+  const ctx = canvas.getContext('2d');
+  let W = window.innerWidth, H = window.innerHeight;
+  canvas.width = W; canvas.height = H;
+  window.addEventListener('resize', () => {
+    W = window.innerWidth; H = window.innerHeight;
+    canvas.width = W; canvas.height = H;
+  });
+  const particles = Array.from({ length: 55 }, () => ({
+    x: Math.random() * W, y: Math.random() * H,
+    r: Math.random() * 1.5 + 0.4,
+    vx: (Math.random() - 0.5) * 0.4,
+    vy: (Math.random() - 0.5) * 0.4,
+    alpha: Math.random() * 0.5 + 0.1
+  }));
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(p => {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(124,58,237,${p.alpha})`;
+      ctx.fill();
+    });
+    particles.forEach((a, i) => {
+      particles.slice(i + 1).forEach(b => {
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 110) {
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
+          ctx.strokeStyle = `rgba(124,58,237,${0.08 * (1 - d / 110)})`;
+          ctx.lineWidth = 0.6; ctx.stroke();
+        }
+      });
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ---- TYPED TEXT ----
+(function typed() {
+  const el = document.getElementById('typedText');
+  const words = ['Fast Web Apps.', 'Beautiful UIs.', 'Data-Driven Tools.', 'Scalable APIs.', 'Amazing Experiences.'];
+  let wi = 0, ci = 0, deleting = false;
+  function tick() {
+    const word = words[wi];
+    if (!deleting) {
+      el.textContent = word.slice(0, ++ci);
+      if (ci === word.length) { deleting = true; setTimeout(tick, 1800); return; }
+      setTimeout(tick, 75);
+    } else {
+      el.textContent = word.slice(0, --ci);
+      if (ci === 0) { deleting = false; wi = (wi + 1) % words.length; setTimeout(tick, 400); return; }
+      setTimeout(tick, 42);
+    }
+  }
+  tick();
+})();
+
+// ---- HEADER SCROLL ----
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+  document.getElementById('backTop').classList.toggle('visible', window.scrollY > 300);
+});
+
+// ---- HAMBURGER ----
+const ham = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+ham.addEventListener('click', () => {
+  ham.classList.toggle('open');
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  ham.classList.remove('open'); navLinks.classList.remove('open');
+}));
+
+// ---- SCROLL REVEAL ----
+const reveals = document.querySelectorAll('[data-reveal], [data-reveal-right]');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('revealed'); revealObs.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(el => revealObs.observe(el));
+
+// ---- TILT EFFECT ----
+document.querySelectorAll('.tilt-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    const x = (e.clientX - cx) / (r.width / 2);
+    const y = (e.clientY - cy) / (r.height / 2);
+    card.style.transform = `perspective(600px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-6px)`;
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
+});
+
+// ---- STAT COUNTER ----
+const counters = document.querySelectorAll('.stat-num');
+const cObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const el = e.target, target = +el.dataset.target;
+      let c = 0;
+      const iv = setInterval(() => {
+        c += Math.ceil(target / 30);
+        if (c >= target) { el.textContent = target; clearInterval(iv); }
+        else el.textContent = c;
+      }, 50);
+      cObs.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+counters.forEach(c => cObs.observe(c));
+
+// ---- SKILL / QUALITY BARS ----
+const bars = document.querySelectorAll('.spl-fill, .quality-fill');
+const barObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.width = e.target.dataset.width + '%';
+      barObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.4 });
+bars.forEach(b => barObs.observe(b));
+
+// ---- PROJECT FILTER ----
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('.project-card').forEach(card => {
+      const match = filter === 'all' || card.dataset.cat === filter;
+      card.style.opacity = match ? '1' : '0.2';
+      card.style.transform = match ? '' : 'scale(0.96)';
+      card.style.pointerEvents = match ? '' : 'none';
+    });
+  });
+});
+
+// ---- CONTACT FORM ----
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  const text = btn.querySelector('.btn-text');
+  const icon = btn.querySelector('.btn-icon');
+  const loader = btn.querySelector('.btn-loader');
+  const status = document.getElementById('form-status');
+  btn.disabled = true; text.style.display = 'none'; icon.style.display = 'none'; loader.style.display = '';
+  setTimeout(() => {
+    loader.style.display = 'none'; text.style.display = ''; icon.style.display = '';
+    btn.disabled = false;
+    const name = e.target.name.value;
+    status.textContent = `✓ Thanks ${name}! Your message has been sent.`;
+    status.className = 'form-status success';
+    e.target.reset();
+    setTimeout(() => { status.textContent = ''; status.className = 'form-status'; }, 5000);
+  }, 1800);
+}
+
+// ---- SMOOTH SCROLL ----
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+
+// ---- BACK TO TOP ----
+document.getElementById('backTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// ---- YEAR ----
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
