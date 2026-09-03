@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Syed Qazi Burhan Ul Haq</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --dark:   #0f1626;
+      --accent: #c8922a;
+      --text:   #1a1a2e;
+      --muted:  #555e6e;
+      --light:  #f4f6fb;
+      --border: #dce3ef;
+      --white:  #ffffff;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #e8ecf4;
+      color: var(--text);
+      min-height: 100vh;
+      padding: 30px 16px 60px;
+    }
+
+    /* ---- TOP BAR ---- */
+    .topbar {
+      max-width: 960px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      background: var(--dark);
+      color: #fff;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .back-btn:hover { background: #1e2d4a; }
+
+    .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .print-btn:hover { background: #b07d20; }
+
+    /* ---- CV WRAPPER ---- */
+    .cv {
+      max-width: 960px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+    }
+
+    /* ---- HEADER ---- */
+    .cv-header {
+      background: var(--dark);
+      padding: 40px 50px 32px;
+      text-align: center;
+      position: relative;
+    }
+    .cv-header h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .cv-header .subtitle {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    /* ---- BODY LAYOUT ---- */
+    .cv-body {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+    }
+
+    /* ---- SIDEBAR ---- */
+    .sidebar {
+      background: #1a2540;
+      padding: 30px 24px;
+      color: #c8d0de;
+    }
+    .sidebar-section { margin-bottom: 28px; }
+    .sidebar-section:last-child { margin-bottom: 0; }
+
+    .sidebar h3 {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--white);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+
+    .sidebar-contact a,
+    .sidebar-contact span {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: #b0bcd0;
+      margin-bottom: 10px;
+      text-decoration: none;
+      line-height: 1.4;
+      transition: color 0.2s;
+    }
+    .sidebar-contact a:hover { color: var(--accent); }
+    .sidebar-contact i { color: var(--accent); margin-top: 2px; min-width: 14px; font-size: 0.75rem; }
+
+    .skill-group { margin-bottom: 14px; }
+    .skill-group-label {
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      color: #b0bcd0;
+      margin-bottom: 5px;
+    }
+    .skill-item::before {
+      content: '';
+      width: 5px; height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .achievement-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: #b0bcd0;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .achievement-item i { color: #f5c842; margin-top: 2px; font-size: 0.7rem; }
+
+    /* ---- MAIN ---- */
+    .main {
+      padding: 32px 40px 36px;
+    }
+
+    .main-section { margin-bottom: 28px; }
+    .main-section:last-child { margin-bottom: 0; }
+
+    .main-section h2 {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    .summary-text {
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.75;
+      text-align: justify;
+    }
+
+    /* Education */
+    .edu-item { margin-bottom: 16px; }
+    .edu-item:last-child { margin-bottom: 0; }
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+    .edu-degree {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .edu-year {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .edu-school {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+    .edu-coursework {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .edu-coursework strong { color: var(--text); font-style: normal; }
+
+    /* Projects */
+    .project-item { margin-bottom: 18px; }
+    .project-item:last-child { margin-bottom: 0; }
+    .project-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .project-name {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .project-award {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #c8922a;
+      background: rgba(200,146,42,0.1);
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(200,146,42,0.25);
+    }
+    .project-desc {
+      font-size: 0.81rem;
+      color: var(--muted);
+      line-height: 1.65;
+      padding-left: 14px;
+      position: relative;
+    }
+    .project-desc::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 7px;
+      width: 5px; height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    /* Career Objective */
+    .objective-text {
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.75;
+      text-align: justify;
+    }
+
+    /* ---- PRINT ---- */
+    @media print {
+      body { background: white; padding: 0; }
+      .topbar { display: none; }
+      .cv { box-shadow: none; border-radius: 0; }
+    }
+
+    @media (max-width: 680px) {
+      .cv-body { grid-template-columns: 1fr; }
+      .cv-header { padding: 28px 24px 22px; }
+      .cv-header h1 { font-size: 1.5rem; }
+      .main { padding: 24px 22px; }
+      .sidebar { padding: 24px 22px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Controls -->
+  <div class="topbar">
+    <a href="index.html" class="back-btn">
+      <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+    <button class="print-btn" onclick="window.print()">
+      <i class="fas fa-download"></i> Save as PDF
+    </button>
+  </div>
+
+  <!-- CV Document -->
+  <div class="cv">
+
+    <!-- Header -->
+    <div class="cv-header">
+      <h1>Syed Qazi Burhan Ul Haq</h1>
+      <p class="subtitle">Software Engineering Student &nbsp;•&nbsp; Full-Stack Web Developer</p>
+    </div>
+
+    <!-- Body -->
+    <div class="cv-body">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+
+        <div class="sidebar-section">
+          <h3>Contact</h3>
+          <div class="sidebar-contact">
+            <a href="https://linkedin.com/in/syed-qazi-burhan-ul-haq-36aa90333" target="_blank">
+              <i class="fab fa-linkedin"></i>
+              linkedin.com/in/syed-qazi-burhan-ul-haq
+            </a>
+            <a href="https://github.com/Qazi-Burhan" target="_blank">
+              <i class="fab fa-github"></i>
+              github.com/Qazi-Burhan
+            </a>
+            <a href="index.html">
+              <i class="fas fa-globe"></i>
+              Portfolio Website
+            </a>
+            <a href="mailto:syedqaziburhan27@gmail.com">
+              <i class="fas fa-envelope"></i>
+              syedqaziburhan27@gmail.com
+            </a>
+            <span>
+              <i class="fas fa-map-marker-alt"></i>
+              Hyderabad, Pakistan
+            </span>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>Technical Skills</h3>
+
+          <div class="skill-group">
+            <div class="skill-group-label">Programming Languages</div>
+            <div class="skill-item">Python</div>
+            <div class="skill-item">Java</div>
+            <div class="skill-item">SQL</div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-label">Web Development</div>
+            <div class="skill-item">HTML5</div>
+            <div class="skill-item">CSS3</div>
+            <div class="skill-item">React</div>
+            <div class="skill-item">Full-Stack Web Dev</div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-label">Databases</div>
+            <div class="skill-item">MySQL</div>
+            <div class="skill-item">SQL Server</div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-label">AI & Software Eng.</div>
+            <div class="skill-item">Prompt Engineering</div>
+            <div class="skill-item">Software Design Principles</div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-label">Tools & Technologies</div>
+            <div class="skill-item">Git / GitHub</div>
+            <div class="skill-item">VS Code</div>
+            <div class="skill-item">JavaFX</div>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>Soft Skills</h3>
+          <div class="skill-item">Analytical Thinking</div>
+          <div class="skill-item">Problem Solving</div>
+          <div class="skill-item">Teamwork & Collaboration</div>
+          <div class="skill-item">Communication Skills</div>
+          <div class="skill-item">Quick Learner</div>
+          <div class="skill-item">Leadership</div>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>Achievements</h3>
+          <div class="achievement-item">
+            <i class="fas fa-trophy"></i>
+            3rd Position — Lab Management System (TechStock)
+          </div>
+          <div class="achievement-item">
+            <i class="fas fa-trophy"></i>
+            3rd Position — Python Typing Game
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main">
+
+        <div class="main-section">
+          <h2>Professional Summary</h2>
+          <p class="summary-text">
+            Detail-oriented Software Engineering student with hands-on experience across the full-stack development lifecycle — from front-end interfaces in React to back-end systems in Java, Spring Boot, and Node.js. Skilled in relational database design with MySQL and SQL Server, and in Python for logic-driven applications. Proven track record of delivering academic and personal projects spanning disaster management, CPU scheduling simulation, and inventory/lab management systems. Recognized for building scalable, user-friendly applications and eager to bring strong problem-solving and collaborative skills to a professional software development team.
+          </p>
+        </div>
+
+        <div class="main-section">
+          <h2>Education</h2>
+
+          <div class="edu-item">
+            <div class="edu-row">
+              <span class="edu-degree">Bachelor of Software Engineering</span>
+              <span class="edu-year">2024 – Present</span>
+            </div>
+            <div class="edu-school">Sir Syed University of Engineering &amp; Technology</div>
+            <div class="edu-coursework">
+              <strong>Relevant Coursework:</strong> Programming Fundamentals | Object-Oriented Programming | Data Structures | Database Systems | Software Engineering
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-row">
+              <span class="edu-degree">FSc Pre-Engineering</span>
+              <span class="edu-year">2022 – 2024</span>
+            </div>
+            <div class="edu-school">Govt. Ghulam Hussain Hidayatullah, Hyderabad</div>
+          </div>
+        </div>
+
+        <div class="main-section">
+          <h2>Academic &amp; Personal Projects</h2>
+
+          <div class="project-item">
+            <div class="project-row">
+              <span class="project-name">Two Phase Hybrid Priority Algorithm</span>
+            </div>
+            <p class="project-desc">
+              Engineered a full-stack CPU scheduling simulator using React, Spring Boot, and SQL Server, implementing Two-Phase Hybrid Priority Algorithm (THPA) logic, real-time algorithm comparison, interactive Gantt chart visualizations, and automated PDF report generation.
+            </p>
+          </div>
+
+          <div class="project-item">
+            <div class="project-row">
+              <span class="project-name">Phoenix Grid</span>
+            </div>
+            <p class="project-desc">
+              Architected a full-stack disaster management platform delivering real-time monitoring, AI-powered dashboards, and secure user management, using React, Node.js, JavaScript, and SQL Server.
+            </p>
+          </div>
+
+          <div class="project-item">
+            <div class="project-row">
+              <span class="project-name">Lab Management System (TechStock)</span>
+              <span class="project-award">🏆 3rd Position</span>
+            </div>
+            <p class="project-desc">
+              Designed and built a JavaFX and MySQL-based Lab Management System with inventory tracking, issue/return logging, maintenance records, and secure authentication — awarded 3rd Position for technical execution.
+            </p>
+          </div>
+
+          <div class="project-item">
+            <div class="project-row">
+              <span class="project-name">Game Development Projects (Python Typing Game)</span>
+              <span class="project-award">🏆 3rd Position</span>
+            </div>
+            <p class="project-desc">
+              Built a Python-based typing game applying core programming logic, problem-solving, and UI/UX design principles — awarded 3rd Position for technical execution.
+            </p>
+          </div>
+        </div>
+
+        <div class="main-section">
+          <h2>Career Objective</h2>
+          <p class="objective-text">
+            Seeking an entry-level Software Development role where I can apply strong programming fundamentals and full-stack development skills to build innovative, scalable applications — while continuously growing technically and contributing measurable value to the organization.
+          </p>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>
